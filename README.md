@@ -59,9 +59,3 @@ I'm a software developer with a passion for building modern, reliable and intuit
 Always happy to talk about technology, interesting projects and new opportunities.
 
 **Email:** [riccardozunino@icloud.com](mailto:riccardozunino@icloud.com)
-
----
-
-<div align="center">
-  <sub>Curiosity drives everything I build.</sub>
-</div>
